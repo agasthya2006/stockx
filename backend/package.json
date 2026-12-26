@@ -1,0 +1,29 @@
+{
+  "name": "stockx-backend",
+  "version": "1.0.0",
+  "description": "StockX Stock Exchange Matching Engine Simulator - Backend & Algorithms",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "test:milestone1": "node --test tests/dataStructures.test.js tests/priority.test.js tests/matching.test.js tests/partialFill.test.js tests/cancellation.test.js tests/parity.test.js",
+    "test:milestone2": "node --test tests/api.test.js",
+    "benchmark": "node --expose-gc benchmarks/runBenchmark.js --save --export"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "stock-exchange",
+    "matching-engine",
+    "price-time-priority",
+    "avl-tree",
+    "fifo"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  }
+}
