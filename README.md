@@ -38,7 +38,7 @@ StockX demonstrates how real-world exchanges solve this deterministically using 
 | **Backend** | Node.js `v24` (`>=22`), Express.js, Socket.IO |
 | **Algorithms** | Pure JavaScript — Self-balancing `AVLTree`, Doubly Linked List `FIFOQueue`, `Map` Hash Index |
 | **Database** | SQLite via Node.js built-in `node:sqlite` (`DatabaseSync`, zero native compilation) |
-| **Testing** | Built-in `node:test` + `node:assert/strict` (44 tests) |
+| **Testing** | Built-in `node:test` + `node:assert/strict` (46 tests) |
 
 ---
 
@@ -85,7 +85,7 @@ BZP/
 │   ├── config/marketConfig.js    # 6 NSE symbols, tick helpers, trader defaults
 │   ├── routes/                   # orderRoutes.js, tradeRoutes.js, benchmarkRoutes.js
 │   ├── services/                 # database.js, matchingService.js, benchmarkService.js
-│   ├── tests/                    # 8 suites (44 tests)
+│   ├── tests/                    # 10 suites (46 tests)
 │   ├── .env.example
 │   └── server.js
 ├── frontend/
@@ -177,7 +177,11 @@ Full report: [BENCHMARK_REPORT.md](backend/benchmarks/BENCHMARK_REPORT.md) · Da
 ## 8. Installation & Local Setup
 
 ```bash
-# 1. Install backend dependencies & run all 44 tests
+# 0. Clone the repository
+git clone https://github.com/agasthya2006/stockx.git
+cd stockx
+
+# 1. Install backend dependencies & run all 46 tests
 cd backend
 npm install
 npm test
@@ -203,6 +207,7 @@ node --expose-gc benchmarks/runBenchmark.js 500000 1000000 --iterations=5 --naiv
 
 ## 9. Deployment Guide (Vercel + Render)
 
+> **GitHub Repository**: [https://github.com/agasthya2006/stockx](https://github.com/agasthya2006/stockx)  
 > **Live Deployment URL**: _Pending user account connection — follow the steps below to publish._
 
 ### Backend (Render — Free Tier)
@@ -274,9 +279,10 @@ _Capture screenshots after launching `npm start` and `npm run dev` locally or af
 - [x] FIFO priority verified on identical prices and identical timestamps
 - [x] HashMap-based $O(1)$ cancellation verified across head/middle/tail & empty-level cleanup
 - [x] Partial fills & multi-level sweeps verified
-- [x] All REST APIs + Socket.IO real-time updates verified (44/44 backend tests + E2E Axios/WebSocket test)
+- [x] All REST APIs + Socket.IO real-time updates verified (46/46 backend tests + E2E Axios/WebSocket test)
 - [x] Actual 5-run benchmark results measured, saved to SQLite, and exported (`results.json`, `results.csv`, `BENCHMARK_REPORT.md`)
 - [x] Trade logs, order books, remaining quantities, and cancellations match 100% (SHA-256 parity `PASS`)
-- [x] React Angel One–style frontend built cleanly (`vite build`, 7 pages, Axios, Socket.IO, 5 Recharts charts)
+- [x] React Angel One–style frontend built cleanly (`vite build`, 7 pages + Ask AI, Axios, Socket.IO, 5 Recharts charts)
 - [x] Deployment configs created (`.gitignore`, `vercel.json`, `render.yaml`, `.env.example` files)
-- [ ] Live GitHub push, Vercel/Render deploy URL, and backup demo video recording (user-side actions)
+- [x] GitHub repository pushed (`https://github.com/agasthya2006/stockx`)
+- [ ] Live Vercel/Render deploy URL & backup demo video recording (user-side actions)
