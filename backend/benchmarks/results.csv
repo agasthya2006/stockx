@@ -1,0 +1,6 @@
+event_count,iterations,seed,naive_time_ms,opt_time_ms,speedup_factor,speed_improvement_pct,naive_throughput_ops_s,opt_throughput_ops_s,naive_avg_latency_us,opt_avg_latency_us,naive_insert_latency_us,opt_insert_latency_us,naive_match_latency_us,opt_match_latency_us,naive_cancel_latency_us,opt_cancel_latency_us,naive_peak_memory_mb,opt_peak_memory_mb,executed_trades,partial_fills,cancellations,max_active_resting_orders,parity_verified,parity_passed
+10000,5,20261226,49.847,25.163,1.98,49.52,203406.6,423501,4.985,2.516,1.222,2.179,2.432,2.547,20.809,1.052,14.07,14.26,6309,6268,364,1807,true,true
+50000,5,20261226,3039.309,99.824,30.45,96.72,17256.6,535432.8,60.786,1.996,7.906,1.598,11.162,2.215,348.401,0.862,45.16,52.25,33659,33429,1522,7097,true,true
+100000,5,20261226,11391.58,103.591,109.97,99.09,8853.7,1028968.1,113.916,1.036,8.391,0.874,12.139,1.12,699.977,0.464,85.39,90.85,68263,67774,3158,13105,true,true
+500000,5,20261226,,870.858,,,,605534.9,,1.742,,1.555,,1.777,,0.943,,223.79,357465,354553,23887,40649,false,
+1000000,5,20261226,,2151.977,,,,487117.9,,2.152,,1.935,,2.115,,1.119,,398.59,723797,717876,51500,68497,false,

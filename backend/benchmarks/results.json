@@ -1,0 +1,516 @@
+{
+  "environment": {
+    "capturedAt": "2026-12-26T12:37:23.726Z",
+    "platform": "win32 10.0.26300",
+    "arch": "x64",
+    "cpuModel": "13th Gen Intel(R) Core(TM) i7-1355U",
+    "cpuCores": 12,
+    "totalMemoryGb": 15.65,
+    "nodeVersion": "v24.18.0",
+    "v8Version": "13.6.233.17-node.50",
+    "gcExposed": true
+  },
+  "benchmarkSizes": [
+    10000,
+    50000,
+    100000,
+    500000,
+    1000000
+  ],
+  "results": [
+    {
+      "id": 1,
+      "createdAt": 1798288257193,
+      "eventCount": 10000,
+      "iterations": 5,
+      "seed": 20261226,
+      "distribution": {
+        "restingLimitOrders": "40%",
+        "marketableOrders": "30%",
+        "cancellations": "15%",
+        "additionalLimitOrders": "15%"
+      },
+      "naive": {
+        "iterations": 5,
+        "totalTimeMs": 49.847,
+        "avgLatencyMs": 0.004985,
+        "avgLatencyUs": 4.985,
+        "insertionLatencyUs": 1.222,
+        "matchingLatencyUs": 2.432,
+        "cancellationLatencyUs": 20.809,
+        "throughputOpsPerSec": 203406.6,
+        "peakMemoryMb": 14.07,
+        "memoryDeltaMb": 7.75,
+        "executedTrades": 6309,
+        "partialFills": 6268,
+        "cancellations": 364,
+        "cancelAttempts": 1487,
+        "maxActiveRestingOrders": 1807,
+        "insertEvents": 4990,
+        "matchEvents": 3523,
+        "runs": [
+          {
+            "totalTimeMs": 46.623,
+            "throughputOpsPerSec": 214487.8,
+            "peakMemoryMb": 14.39
+          },
+          {
+            "totalTimeMs": 40.421,
+            "throughputOpsPerSec": 247394.9,
+            "peakMemoryMb": 13.7
+          },
+          {
+            "totalTimeMs": 53.224,
+            "throughputOpsPerSec": 187884.5,
+            "peakMemoryMb": 13.95
+          },
+          {
+            "totalTimeMs": 53.262,
+            "throughputOpsPerSec": 187751.1,
+            "peakMemoryMb": 14.13
+          },
+          {
+            "totalTimeMs": 55.706,
+            "throughputOpsPerSec": 179514.5,
+            "peakMemoryMb": 14.15
+          }
+        ]
+      },
+      "optimized": {
+        "iterations": 5,
+        "totalTimeMs": 25.163,
+        "avgLatencyMs": 0.002516,
+        "avgLatencyUs": 2.516,
+        "insertionLatencyUs": 2.179,
+        "matchingLatencyUs": 2.547,
+        "cancellationLatencyUs": 1.052,
+        "throughputOpsPerSec": 423501,
+        "peakMemoryMb": 14.26,
+        "memoryDeltaMb": 7.97,
+        "executedTrades": 6309,
+        "partialFills": 6268,
+        "cancellations": 364,
+        "cancelAttempts": 1487,
+        "maxActiveRestingOrders": 1807,
+        "insertEvents": 4990,
+        "matchEvents": 3523,
+        "runs": [
+          {
+            "totalTimeMs": 32.987,
+            "throughputOpsPerSec": 303147,
+            "peakMemoryMb": 10.85
+          },
+          {
+            "totalTimeMs": 16.221,
+            "throughputOpsPerSec": 616473.4,
+            "peakMemoryMb": 14.62
+          },
+          {
+            "totalTimeMs": 21.087,
+            "throughputOpsPerSec": 474230.3,
+            "peakMemoryMb": 14.59
+          },
+          {
+            "totalTimeMs": 25.919,
+            "throughputOpsPerSec": 385812.9,
+            "peakMemoryMb": 14.55
+          },
+          {
+            "totalTimeMs": 29.6,
+            "throughputOpsPerSec": 337841.3,
+            "peakMemoryMb": 16.71
+          }
+        ]
+      },
+      "comparison": {
+        "speedupFactor": 1.98,
+        "speedImprovementPct": 49.52,
+        "throughputImprovementPct": 108.2
+      },
+      "verification": {
+        "verified": true,
+        "identicalTradeLogs": true,
+        "identicalOrderBook": true,
+        "identicalRemainingQuantities": true,
+        "identicalCancellations": true,
+        "allPassed": true
+      }
+    },
+    {
+      "id": 2,
+      "createdAt": 1798288257198,
+      "eventCount": 50000,
+      "iterations": 5,
+      "seed": 20261226,
+      "distribution": {
+        "restingLimitOrders": "40%",
+        "marketableOrders": "30%",
+        "cancellations": "15%",
+        "additionalLimitOrders": "15%"
+      },
+      "naive": {
+        "iterations": 5,
+        "totalTimeMs": 3039.309,
+        "avgLatencyMs": 0.060786,
+        "avgLatencyUs": 60.786,
+        "insertionLatencyUs": 7.906,
+        "matchingLatencyUs": 11.162,
+        "cancellationLatencyUs": 348.401,
+        "throughputOpsPerSec": 17256.6,
+        "peakMemoryMb": 45.16,
+        "memoryDeltaMb": 32.77,
+        "executedTrades": 33659,
+        "partialFills": 33429,
+        "cancellations": 1522,
+        "cancelAttempts": 7513,
+        "maxActiveRestingOrders": 7097,
+        "insertEvents": 24769,
+        "matchEvents": 17718,
+        "runs": [
+          {
+            "totalTimeMs": 2063.189,
+            "throughputOpsPerSec": 24234.3,
+            "peakMemoryMb": 44.42
+          },
+          {
+            "totalTimeMs": 3469.359,
+            "throughputOpsPerSec": 14411.9,
+            "peakMemoryMb": 44.62
+          },
+          {
+            "totalTimeMs": 3625.779,
+            "throughputOpsPerSec": 13790.1,
+            "peakMemoryMb": 45.57
+          },
+          {
+            "totalTimeMs": 3460.757,
+            "throughputOpsPerSec": 14447.7,
+            "peakMemoryMb": 45.59
+          },
+          {
+            "totalTimeMs": 2577.463,
+            "throughputOpsPerSec": 19398.9,
+            "peakMemoryMb": 45.61
+          }
+        ]
+      },
+      "optimized": {
+        "iterations": 5,
+        "totalTimeMs": 99.824,
+        "avgLatencyMs": 0.001996,
+        "avgLatencyUs": 1.996,
+        "insertionLatencyUs": 1.598,
+        "matchingLatencyUs": 2.215,
+        "cancellationLatencyUs": 0.862,
+        "throughputOpsPerSec": 535432.8,
+        "peakMemoryMb": 52.25,
+        "memoryDeltaMb": 39.9,
+        "executedTrades": 33659,
+        "partialFills": 33429,
+        "cancellations": 1522,
+        "cancelAttempts": 7513,
+        "maxActiveRestingOrders": 7097,
+        "insertEvents": 24769,
+        "matchEvents": 17718,
+        "runs": [
+          {
+            "totalTimeMs": 150.218,
+            "throughputOpsPerSec": 332848.9,
+            "peakMemoryMb": 45.27
+          },
+          {
+            "totalTimeMs": 86.808,
+            "throughputOpsPerSec": 575982.5,
+            "peakMemoryMb": 48.5
+          },
+          {
+            "totalTimeMs": 109.734,
+            "throughputOpsPerSec": 455646,
+            "peakMemoryMb": 55.78
+          },
+          {
+            "totalTimeMs": 76.118,
+            "throughputOpsPerSec": 656877.4,
+            "peakMemoryMb": 55.76
+          },
+          {
+            "totalTimeMs": 76.242,
+            "throughputOpsPerSec": 655809.1,
+            "peakMemoryMb": 55.93
+          }
+        ]
+      },
+      "comparison": {
+        "speedupFactor": 30.45,
+        "speedImprovementPct": 96.72,
+        "throughputImprovementPct": 3002.77
+      },
+      "verification": {
+        "verified": true,
+        "identicalTradeLogs": true,
+        "identicalOrderBook": true,
+        "identicalRemainingQuantities": true,
+        "identicalCancellations": true,
+        "allPassed": true
+      }
+    },
+    {
+      "id": 3,
+      "createdAt": 1798288257203,
+      "eventCount": 100000,
+      "iterations": 5,
+      "seed": 20261226,
+      "distribution": {
+        "restingLimitOrders": "40%",
+        "marketableOrders": "30%",
+        "cancellations": "15%",
+        "additionalLimitOrders": "15%"
+      },
+      "naive": {
+        "iterations": 5,
+        "totalTimeMs": 11391.58,
+        "avgLatencyMs": 0.113916,
+        "avgLatencyUs": 113.916,
+        "insertionLatencyUs": 8.391,
+        "matchingLatencyUs": 12.139,
+        "cancellationLatencyUs": 699.977,
+        "throughputOpsPerSec": 8853.7,
+        "peakMemoryMb": 85.39,
+        "memoryDeltaMb": 65.42,
+        "executedTrades": 68263,
+        "partialFills": 67774,
+        "cancellations": 3158,
+        "cancelAttempts": 14985,
+        "maxActiveRestingOrders": 13105,
+        "insertEvents": 49601,
+        "matchEvents": 35414,
+        "runs": [
+          {
+            "totalTimeMs": 10302.394,
+            "throughputOpsPerSec": 9706.5,
+            "peakMemoryMb": 83.02
+          },
+          {
+            "totalTimeMs": 12990.419,
+            "throughputOpsPerSec": 7698,
+            "peakMemoryMb": 86
+          },
+          {
+            "totalTimeMs": 12327.954,
+            "throughputOpsPerSec": 8111.6,
+            "peakMemoryMb": 85.87
+          },
+          {
+            "totalTimeMs": 10855.708,
+            "throughputOpsPerSec": 9211.7,
+            "peakMemoryMb": 86.01
+          },
+          {
+            "totalTimeMs": 10481.424,
+            "throughputOpsPerSec": 9540.7,
+            "peakMemoryMb": 86.03
+          }
+        ]
+      },
+      "optimized": {
+        "iterations": 5,
+        "totalTimeMs": 103.591,
+        "avgLatencyMs": 0.001036,
+        "avgLatencyUs": 1.036,
+        "insertionLatencyUs": 0.874,
+        "matchingLatencyUs": 1.12,
+        "cancellationLatencyUs": 0.464,
+        "throughputOpsPerSec": 1028968.1,
+        "peakMemoryMb": 90.85,
+        "memoryDeltaMb": 70.92,
+        "executedTrades": 68263,
+        "partialFills": 67774,
+        "cancellations": 3158,
+        "cancelAttempts": 14985,
+        "maxActiveRestingOrders": 13105,
+        "insertEvents": 49601,
+        "matchEvents": 35414,
+        "runs": [
+          {
+            "totalTimeMs": 162.131,
+            "throughputOpsPerSec": 616784.1,
+            "peakMemoryMb": 86.88
+          },
+          {
+            "totalTimeMs": 99.442,
+            "throughputOpsPerSec": 1005613.3,
+            "peakMemoryMb": 91.89
+          },
+          {
+            "totalTimeMs": 86.976,
+            "throughputOpsPerSec": 1149743.8,
+            "peakMemoryMb": 91.92
+          },
+          {
+            "totalTimeMs": 90.611,
+            "throughputOpsPerSec": 1103618.8,
+            "peakMemoryMb": 91.76
+          },
+          {
+            "totalTimeMs": 78.797,
+            "throughputOpsPerSec": 1269080.6,
+            "peakMemoryMb": 91.8
+          }
+        ]
+      },
+      "comparison": {
+        "speedupFactor": 109.97,
+        "speedImprovementPct": 99.09,
+        "throughputImprovementPct": 11521.9
+      },
+      "verification": {
+        "verified": true,
+        "identicalTradeLogs": true,
+        "identicalOrderBook": true,
+        "identicalRemainingQuantities": true,
+        "identicalCancellations": true,
+        "allPassed": true
+      }
+    },
+    {
+      "id": 4,
+      "createdAt": 1798288289985,
+      "eventCount": 500000,
+      "iterations": 5,
+      "seed": 20261226,
+      "distribution": {
+        "restingLimitOrders": "40%",
+        "marketableOrders": "30%",
+        "cancellations": "15%",
+        "additionalLimitOrders": "15%"
+      },
+      "naive": null,
+      "optimized": {
+        "iterations": 5,
+        "totalTimeMs": 870.858,
+        "avgLatencyMs": 0.001742,
+        "avgLatencyUs": 1.742,
+        "insertionLatencyUs": 1.555,
+        "matchingLatencyUs": 1.777,
+        "cancellationLatencyUs": 0.943,
+        "throughputOpsPerSec": 605534.9,
+        "peakMemoryMb": 223.79,
+        "memoryDeltaMb": 143.54,
+        "executedTrades": 357465,
+        "partialFills": 354553,
+        "cancellations": 23887,
+        "cancelAttempts": 75119,
+        "maxActiveRestingOrders": 40649,
+        "insertEvents": 246332,
+        "matchEvents": 178549,
+        "runs": [
+          {
+            "totalTimeMs": 1013.704,
+            "throughputOpsPerSec": 493240.7,
+            "peakMemoryMb": 230.48
+          },
+          {
+            "totalTimeMs": 737.976,
+            "throughputOpsPerSec": 677528.6,
+            "peakMemoryMb": 221.7
+          },
+          {
+            "totalTimeMs": 574.155,
+            "throughputOpsPerSec": 870844.7,
+            "peakMemoryMb": 222.2
+          },
+          {
+            "totalTimeMs": 1004.648,
+            "throughputOpsPerSec": 497687,
+            "peakMemoryMb": 222.46
+          },
+          {
+            "totalTimeMs": 1023.807,
+            "throughputOpsPerSec": 488373.4,
+            "peakMemoryMb": 222.11
+          }
+        ]
+      },
+      "comparison": {
+        "speedupFactor": null,
+        "speedImprovementPct": null,
+        "throughputImprovementPct": null
+      },
+      "verification": {
+        "verified": false,
+        "note": "Naive engine skipped for this size.",
+        "allPassed": null
+      }
+    },
+    {
+      "id": 5,
+      "createdAt": 1798288290008,
+      "eventCount": 1000000,
+      "iterations": 5,
+      "seed": 20261226,
+      "distribution": {
+        "restingLimitOrders": "40%",
+        "marketableOrders": "30%",
+        "cancellations": "15%",
+        "additionalLimitOrders": "15%"
+      },
+      "naive": null,
+      "optimized": {
+        "iterations": 5,
+        "totalTimeMs": 2151.977,
+        "avgLatencyMs": 0.002152,
+        "avgLatencyUs": 2.152,
+        "insertionLatencyUs": 1.935,
+        "matchingLatencyUs": 2.115,
+        "cancellationLatencyUs": 1.119,
+        "throughputOpsPerSec": 487117.9,
+        "peakMemoryMb": 398.59,
+        "memoryDeltaMb": 242.72,
+        "executedTrades": 723797,
+        "partialFills": 717876,
+        "cancellations": 51500,
+        "cancelAttempts": 150291,
+        "maxActiveRestingOrders": 68497,
+        "insertEvents": 491293,
+        "matchEvents": 358416,
+        "runs": [
+          {
+            "totalTimeMs": 3182.903,
+            "throughputOpsPerSec": 314178.6,
+            "peakMemoryMb": 398.54
+          },
+          {
+            "totalTimeMs": 1967.615,
+            "throughputOpsPerSec": 508229.5,
+            "peakMemoryMb": 398.61
+          },
+          {
+            "totalTimeMs": 1730.693,
+            "throughputOpsPerSec": 577803.2,
+            "peakMemoryMb": 398.68
+          },
+          {
+            "totalTimeMs": 2061.348,
+            "throughputOpsPerSec": 485119.5,
+            "peakMemoryMb": 398.56
+          },
+          {
+            "totalTimeMs": 1817.327,
+            "throughputOpsPerSec": 550258.7,
+            "peakMemoryMb": 398.57
+          }
+        ]
+      },
+      "comparison": {
+        "speedupFactor": null,
+        "speedImprovementPct": null,
+        "throughputImprovementPct": null
+      },
+      "verification": {
+        "verified": false,
+        "note": "Naive engine skipped for this size.",
+        "allPassed": null
+      }
+    }
+  ]
+}
