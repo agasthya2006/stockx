@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #0e121b;
+    color: #e6ecf5;
+  }
+
+  .num {
+    font-variant-numeric: tabular-nums;
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Crisp compact scrollbars matching Angel One terminal style */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0e121b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #26314a;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a4a6e;
+}
+
+@layer components {
+  .ao-card {
+    @apply bg-ao-card border border-ao-border rounded-lg;
+  }
+
+  .ao-panel {
+    @apply bg-ao-panel border border-ao-border rounded-lg;
+  }
+
+  .ao-input {
+    @apply w-full bg-ao-bg border border-ao-border rounded-md px-3 py-2 text-sm text-ao-text placeholder:text-ao-subtle focus:outline-none focus:border-ao-primary focus:ring-1 focus:ring-ao-primary/40 transition-colors;
+  }
+
+  .ao-th {
+    @apply text-[11px] font-medium uppercase tracking-wider text-ao-muted px-3 py-2 text-left whitespace-nowrap;
+  }
+
+  .ao-td {
+    @apply text-xs px-3 py-2 whitespace-nowrap;
+  }
+}
