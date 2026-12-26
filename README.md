@@ -208,7 +208,8 @@ node --expose-gc benchmarks/runBenchmark.js 500000 1000000 --iterations=5 --naiv
 ## 9. Deployment Guide (Vercel + Render)
 
 > **GitHub Repository**: [https://github.com/agasthya2006/stockx](https://github.com/agasthya2006/stockx)  
-> **Live Deployment URL**: _Pending user account connection — follow the steps below to publish._
+> **Live Frontend (Vercel)**: [https://stockx-lilac.vercel.app](https://stockx-lilac.vercel.app)  
+> **Live Backend API (Render)**: [https://stockx-backend-1fz7.onrender.com/api/health](https://stockx-backend-1fz7.onrender.com/api/health)
 
 ### Backend (Render — Free Tier)
 1. Push this repository to GitHub.
@@ -285,4 +286,5 @@ _Capture screenshots after launching `npm start` and `npm run dev` locally or af
 - [x] React Angel One–style frontend built cleanly (`vite build`, 7 pages + Ask AI, Axios, Socket.IO, 5 Recharts charts)
 - [x] Deployment configs created (`.gitignore`, `vercel.json`, `render.yaml`, `.env.example` files)
 - [x] GitHub repository pushed (`https://github.com/agasthya2006/stockx`)
-- [ ] Live Vercel/Render deploy URL & backup demo video recording (user-side actions)
+- [x] Live deployment verified (Frontend: `https://stockx-lilac.vercel.app` · Backend: `https://stockx-backend-1fz7.onrender.com`)
+- [ ] Backup demo video recording (user-side action)
