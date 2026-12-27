@@ -4,7 +4,7 @@ export function TradesTable({ trades = [], title = 'Trade Execution History', co
   return (
     <div className="ao-card overflow-hidden">
       <div className="px-3.5 py-2.5 border-b border-ao-border flex items-center justify-between">
-        <h3 className="text-xs font-semibold text-white tracking-wide">
+        <h3 className="text-xs font-semibold text-ao-heading tracking-wide">
           {title} <span className="text-ao-muted font-normal">({trades.length})</span>
         </h3>
       </div>
@@ -34,10 +34,10 @@ export function TradesTable({ trades = [], title = 'Trade Execution History', co
               trades.map((t) => (
                 <tr key={t.tradeId} className="hover:bg-ao-hover/60 transition-colors">
                   <td className="ao-td num font-medium text-blue-300">{t.tradeId}</td>
-                  <td className="ao-td font-semibold text-white">{t.symbol}</td>
+                  <td className="ao-td font-semibold text-ao-heading">{t.symbol}</td>
                   <td className="ao-td num text-ao-buy/90">{t.buyerOrderId}</td>
                   <td className="ao-td num text-ao-sell/90">{t.sellerOrderId}</td>
-                  <td className="ao-td num text-right font-semibold text-white">
+                  <td className="ao-td num text-right font-semibold text-ao-heading">
                     {formatINR(t.price)}
                   </td>
                   <td className="ao-td num text-right text-ao-text">

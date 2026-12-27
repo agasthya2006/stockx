@@ -9,7 +9,7 @@ export function OrderBookPage({ quotes, selectedSymbol, onSelectSymbol, orderBoo
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-lg font-bold text-white">Live Order Book · {selectedSymbol}</h1>
+          <h1 className="text-lg font-bold text-ao-heading">Live Order Book · {selectedSymbol}</h1>
           <p className="text-xs text-ao-muted">
             Aggregated Price-Time Priority depth served directly from the AVL Tree &amp; FIFO Doubly Linked Lists
           </p>
@@ -17,7 +17,7 @@ export function OrderBookPage({ quotes, selectedSymbol, onSelectSymbol, orderBoo
         <div className="flex items-center gap-3 text-xs">
           <div className="ao-card px-3 py-2">
             <span className="text-ao-muted">LTP: </span>
-            <span className="num font-bold text-white">{quote ? formatINR(quote.ltp) : '—'}</span>
+            <span className="num font-bold text-ao-heading">{quote ? formatINR(quote.ltp) : '—'}</span>
           </div>
           <div className="ao-card px-3 py-2">
             <span className="text-ao-muted">Bid Levels: </span>
@@ -29,7 +29,7 @@ export function OrderBookPage({ quotes, selectedSymbol, onSelectSymbol, orderBoo
           </div>
           <div className="ao-card px-3 py-2">
             <span className="text-ao-muted">Total Depth: </span>
-            <span className="num font-bold text-white">
+            <span className="num font-bold text-ao-heading">
               {formatNumber((orderBook?.totalBidQuantity || 0) + (orderBook?.totalAskQuantity || 0))}
             </span>
           </div>

@@ -45,14 +45,14 @@ export function PriceChart({ quote, height = 220 }) {
       <div className="flex flex-wrap items-start justify-between gap-3 mb-3">
         <div>
           <div className="flex items-center gap-2">
-            <h2 className="text-base font-bold text-white">{quote.symbol}</h2>
+            <h2 className="text-base font-bold text-ao-heading">{quote.symbol}</h2>
             <span className="text-[10px] font-medium px-1.5 py-0.5 rounded bg-ao-bg border border-ao-border text-ao-muted">
               NSE EQ
             </span>
             <span className="text-xs text-ao-muted hidden sm:inline">{quote.name}</span>
           </div>
           <div className="flex items-baseline gap-2.5 mt-1">
-            <span className="num text-2xl font-bold text-white">{formatINR(quote.ltp)}</span>
+            <span className="num text-2xl font-bold text-ao-heading">{formatINR(quote.ltp)}</span>
             <span className={`num text-xs font-semibold ${up ? 'text-ao-buy' : 'text-ao-sell'}`}>
               {up ? '+' : ''}
               {quote.change.toFixed(2)} ({up ? '+' : ''}
@@ -94,10 +94,10 @@ export function PriceChart({ quote, height = 220 }) {
                 <stop offset="95%" stopColor={strokeColor} stopOpacity={0.02} />
               </linearGradient>
             </defs>
-            <CartesianGrid stroke="#26314A" strokeDasharray="3 3" vertical={false} />
+            <CartesianGrid stroke="var(--ao-chart-grid)" strokeDasharray="3 3" vertical={false} />
             <XAxis
               dataKey="label"
-              tick={{ fill: '#8D9BB5', fontSize: 10 }}
+              tick={{ fill: 'var(--ao-chart-tick)', fontSize: 10 }}
               axisLine={false}
               tickLine={false}
               minTickGap={24}
@@ -105,7 +105,7 @@ export function PriceChart({ quote, height = 220 }) {
             <YAxis
               domain={[minP - pad, maxP + pad]}
               orientation="right"
-              tick={{ fill: '#8D9BB5', fontSize: 10 }}
+              tick={{ fill: 'var(--ao-chart-tick)', fontSize: 10 }}
               axisLine={false}
               tickLine={false}
               width={66}
@@ -113,12 +113,14 @@ export function PriceChart({ quote, height = 220 }) {
             />
             <Tooltip
               contentStyle={{
-                backgroundColor: '#151B28',
-                borderColor: '#26314A',
+                backgroundColor: 'var(--ao-tooltip-bg)',
+                borderColor: 'var(--ao-tooltip-border)',
                 borderRadius: 8,
                 fontSize: 12,
-                color: '#E6ECF5',
+                color: 'var(--ao-tooltip-text)',
               }}
+              itemStyle={{ color: 'var(--ao-tooltip-text)' }}
+              labelStyle={{ color: 'var(--ao-chart-tick)' }}
               formatter={(value) => [formatINR(value), 'Price']}
             />
             <Area

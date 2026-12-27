@@ -20,7 +20,7 @@ export function MyOrdersPage({ orders = [], traderId, onCancelOrder, onNavigate 
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-lg font-bold text-white">My Orders · {traderId}</h1>
+          <h1 className="text-lg font-bold text-ao-heading">My Orders · {traderId}</h1>
           <p className="text-xs text-ao-muted">
             Active and completed limit orders with one-click O(1) Hash Map cancellation
           </p>
@@ -39,7 +39,7 @@ export function MyOrdersPage({ orders = [], traderId, onCancelOrder, onNavigate 
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
         <div className="ao-card p-3">
           <div className="text-[11px] text-ao-muted">Total Orders</div>
-          <div className="num text-lg font-bold text-white mt-0.5">{orders.length}</div>
+          <div className="num text-lg font-bold text-ao-heading mt-0.5">{orders.length}</div>
         </div>
         <div className="ao-card p-3">
           <div className="text-[11px] text-ao-muted">Active (Open / Partial)</div>
@@ -65,7 +65,7 @@ export function MyOrdersPage({ orders = [], traderId, onCancelOrder, onNavigate 
             className={`px-2.5 py-1 rounded text-[11px] font-semibold transition-colors ${
               statusFilter === st
                 ? 'bg-ao-primary text-white'
-                : 'bg-ao-panel border border-ao-border text-ao-muted hover:text-white'
+                : 'bg-ao-panel border border-ao-border text-ao-muted hover:text-ao-heading'
             }`}
           >
             {st.replace('_', ' ')}

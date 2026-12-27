@@ -172,7 +172,7 @@ export function OrderTicket({
               <button
                 type="button"
                 onClick={() => handleSetPriceToTouch('LTP')}
-                className="text-[10px] px-1.5 py-0.5 rounded bg-ao-bg border border-ao-border text-ao-muted hover:text-white"
+                className="text-[10px] px-1.5 py-0.5 rounded bg-ao-bg border border-ao-border text-ao-muted hover:text-ao-heading"
               >
                 LTP
               </button>
@@ -207,7 +207,7 @@ export function OrderTicket({
                   key={q}
                   type="button"
                   onClick={() => setQuantity(String(q))}
-                  className="text-[10px] num px-1.5 py-0.5 rounded bg-ao-bg border border-ao-border text-ao-muted hover:text-white hover:border-ao-primary/60"
+                  className="text-[10px] num px-1.5 py-0.5 rounded bg-ao-bg border border-ao-border text-ao-muted hover:text-ao-heading hover:border-ao-primary/60"
                 >
                   {q}
                 </button>
@@ -230,7 +230,7 @@ export function OrderTicket({
         <div className="bg-ao-bg border border-ao-border rounded-md p-2.5 space-y-1.5 text-[11px]">
           <div className="flex justify-between">
             <span className="text-ao-muted">Order Value</span>
-            <span className="num font-semibold text-white">{formatINR(estimatedValue)}</span>
+            <span className="num font-semibold text-ao-heading">{formatINR(estimatedValue)}</span>
           </div>
           {isBuy ? (
             <div className="flex justify-between">

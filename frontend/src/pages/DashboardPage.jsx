@@ -30,7 +30,7 @@ export function DashboardPage({
         <div className="ao-card p-3.5 flex items-center justify-between">
           <div>
             <div className="text-[11px] text-ao-muted">Net Portfolio Value</div>
-            <div className="num text-lg font-bold text-white mt-0.5">
+            <div className="num text-lg font-bold text-ao-heading mt-0.5">
               {portfolio ? formatINR(portfolio.netWorth) : '—'}
             </div>
             <div className={`num text-[11px] mt-0.5 ${pnlPos ? 'text-ao-buy' : 'text-ao-sell'}`}>
@@ -61,7 +61,7 @@ export function DashboardPage({
         <div className="ao-card p-3.5 flex items-center justify-between">
           <div>
             <div className="text-[11px] text-ao-muted">Active Resting Orders</div>
-            <div className="num text-lg font-bold text-white mt-0.5">
+            <div className="num text-lg font-bold text-ao-heading mt-0.5">
               {formatNumber(engineStats?.activeRestingOrders || 0)}
             </div>
             <div className="text-[11px] text-ao-subtle mt-0.5">

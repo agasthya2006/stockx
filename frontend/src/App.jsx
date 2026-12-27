@@ -47,6 +47,27 @@ export default function App() {
     }
   }, [traderId]);
 
+  const [theme, setTheme] = useState(() => {
+    try {
+      return localStorage.getItem('stockx_theme') === 'light' ? 'light' : 'dark';
+    } catch {
+      return 'dark';
+    }
+  });
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme);
+    try {
+      localStorage.setItem('stockx_theme', theme);
+    } catch {
+      // Ignore storage quota errors
+    }
+  }, [theme]);
+
+  const toggleTheme = useCallback(() => {
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+  }, []);
+
   const [loading, setLoading] = useState(true);
   const [connected, setConnected] = useState(false);
   const [quotes, setQuotes] = useState([]);
@@ -270,6 +291,8 @@ export default function App() {
         onTraderChange={setTraderId}
         portfolio={portfolio}
         engineStats={engineStats}
+        theme={theme}
+        onToggleTheme={toggleTheme}
       />
 
       <div className="flex flex-1 min-h-0">

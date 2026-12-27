@@ -28,7 +28,7 @@ export function MyOrdersTable({ orders = [], onCancelOrder, compact = false }) {
   return (
     <div className="ao-card overflow-hidden">
       <div className="px-3.5 py-2.5 border-b border-ao-border flex items-center justify-between">
-        <h3 className="text-xs font-semibold text-white tracking-wide">
+        <h3 className="text-xs font-semibold text-ao-heading tracking-wide">
           My Orders <span className="text-ao-muted font-normal">({orders.length})</span>
         </h3>
         {error && <span className="text-[11px] text-ao-sell">{error}</span>}
@@ -62,7 +62,7 @@ export function MyOrdersTable({ orders = [], onCancelOrder, compact = false }) {
                 return (
                   <tr key={o.orderId} className="hover:bg-ao-hover/60 transition-colors">
                     <td className="ao-td num text-blue-300 font-medium">{o.orderId}</td>
-                    <td className="ao-td font-semibold text-white">{o.symbol}</td>
+                    <td className="ao-td font-semibold text-ao-heading">{o.symbol}</td>
                     <td className="ao-td">
                       <span
                         className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${
@@ -78,7 +78,7 @@ export function MyOrdersTable({ orders = [], onCancelOrder, compact = false }) {
                     <td className="ao-td num text-right text-ao-muted">
                       {formatNumber(o.originalQuantity)}
                     </td>
-                    <td className="ao-td num text-right font-medium text-white">
+                    <td className="ao-td num text-right font-medium text-ao-heading">
                       {formatNumber(o.remainingQuantity)}
                     </td>
                     <td className="ao-td">

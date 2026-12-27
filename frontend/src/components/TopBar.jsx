@@ -1,4 +1,4 @@
-import { Activity, ChevronDown, Wallet, Wifi, WifiOff } from 'lucide-react';
+import { Activity, ChevronDown, Wallet, Wifi, WifiOff, Sun, Moon } from 'lucide-react';
 import { formatINR, formatNumber } from '../utils/format';
 
 export function TopBar({
@@ -9,6 +9,8 @@ export function TopBar({
   onTraderChange,
   portfolio,
   engineStats,
+  theme = 'dark',
+  onToggleTheme,
 }) {
   return (
     <header className="h-14 bg-ao-panel border-b border-ao-border px-4 flex items-center justify-between gap-4 shrink-0 z-20">
@@ -19,7 +21,7 @@ export function TopBar({
             <Activity className="w-4 h-4 text-white" strokeWidth={2.5} />
           </div>
           <div className="leading-tight">
-            <div className="font-bold text-[15px] tracking-tight text-white flex items-center gap-1.5">
+            <div className="font-bold text-[15px] tracking-tight text-ao-heading flex items-center gap-1.5">
               STOCKX
               <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-ao-primary/20 text-blue-300 border border-ao-primary/40">
                 NSE SIM
@@ -95,6 +97,27 @@ export function TopBar({
             </div>
           </div>
         </div>
+
+        {/* Light / Dark Mode Toggle */}
+        <button
+          type="button"
+          onClick={onToggleTheme}
+          aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+          title={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+          className="flex items-center gap-1.5 bg-ao-card border border-ao-border hover:border-ao-primary/70 text-xs font-medium text-ao-text rounded-md px-2.5 py-1.5 transition-colors"
+        >
+          {theme === 'dark' ? (
+            <>
+              <Sun className="w-3.5 h-3.5 text-ao-amber" />
+              <span className="hidden lg:inline">Light</span>
+            </>
+          ) : (
+            <>
+              <Moon className="w-3.5 h-3.5 text-ao-primary" />
+              <span className="hidden lg:inline">Dark</span>
+            </>
+          )}
+        </button>
 
         {/* Trader Profile Selector (No auth/login) */}
         <div className="relative flex items-center">

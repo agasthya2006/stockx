@@ -67,7 +67,7 @@ export function TradingTerminalPage({
             className={`px-3 py-1.5 rounded-md text-xs font-semibold transition-colors ${
               bottomTab === 'orders'
                 ? 'bg-ao-primary text-white'
-                : 'bg-ao-panel text-ao-muted hover:text-white border border-ao-border'
+                : 'bg-ao-panel text-ao-muted hover:text-ao-heading border border-ao-border'
             }`}
           >
             My Orders ({orders.length})
@@ -79,7 +79,7 @@ export function TradingTerminalPage({
             className={`px-3 py-1.5 rounded-md text-xs font-semibold transition-colors ${
               bottomTab === 'trades'
                 ? 'bg-ao-primary text-white'
-                : 'bg-ao-panel text-ao-muted hover:text-white border border-ao-border'
+                : 'bg-ao-panel text-ao-muted hover:text-ao-heading border border-ao-border'
             }`}
           >
             Executed Trades · {selectedSymbol} ({trades.length})

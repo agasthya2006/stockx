@@ -4,23 +4,25 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Angel One–inspired Dark Pro terminal palette
+        // Angel One–inspired theme tokens backed by CSS variables (Dark + Light)
         ao: {
-          bg: '#0E121B',
-          panel: '#151B28',
-          card: '#1A2233',
-          hover: '#202A40',
-          border: '#26314A',
-          primary: '#3F5BD9',
-          primaryHover: '#4E6BF0',
-          buy: '#00B386',
-          buySoft: 'rgba(0, 179, 134, 0.14)',
-          sell: '#F05252',
-          sellSoft: 'rgba(240, 82, 82, 0.14)',
-          amber: '#F59E0B',
-          text: '#E6ECF5',
-          muted: '#8D9BB5',
-          subtle: '#5E6C87',
+          bg: 'rgb(var(--ao-bg) / <alpha-value>)',
+          panel: 'rgb(var(--ao-panel) / <alpha-value>)',
+          card: 'rgb(var(--ao-card) / <alpha-value>)',
+          hover: 'rgb(var(--ao-hover) / <alpha-value>)',
+          border: 'rgb(var(--ao-border) / <alpha-value>)',
+          primary: 'rgb(var(--ao-primary) / <alpha-value>)',
+          primaryHover: 'rgb(var(--ao-primary-hover) / <alpha-value>)',
+          buy: 'rgb(var(--ao-buy) / <alpha-value>)',
+          buySoft: 'var(--ao-buy-soft)',
+          sell: 'rgb(var(--ao-sell) / <alpha-value>)',
+          sellSoft: 'var(--ao-sell-soft)',
+          amber: 'rgb(var(--ao-amber) / <alpha-value>)',
+          text: 'rgb(var(--ao-text) / <alpha-value>)',
+          heading: 'rgb(var(--ao-heading) / <alpha-value>)',
+          accentText: 'rgb(var(--ao-accent-text) / <alpha-value>)',
+          muted: 'rgb(var(--ao-muted) / <alpha-value>)',
+          subtle: 'rgb(var(--ao-subtle) / <alpha-value>)',
         },
       },
       fontFamily: {

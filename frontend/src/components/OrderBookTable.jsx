@@ -23,7 +23,7 @@ export function OrderBookTable({ orderBook, maxLevels = 10, onPriceClick }) {
       {/* Header */}
       <div className="px-3.5 py-2.5 border-b border-ao-border flex items-center justify-between gap-2">
         <div className="flex items-center gap-2">
-          <h3 className="text-xs font-semibold text-white tracking-wide">
+          <h3 className="text-xs font-semibold text-ao-heading tracking-wide">
             Market Depth {orderBook?.symbol ? `· ${orderBook.symbol}` : ''}
           </h3>
           {onPriceClick && (

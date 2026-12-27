@@ -27,7 +27,7 @@ export function WatchlistPanel({ quotes = [], selectedSymbol, onSelectSymbol }) 
               )}
               <div className="min-w-0 pr-2">
                 <div className="flex items-center gap-1.5">
-                  <span className={`text-xs font-semibold ${active ? 'text-white' : 'text-ao-text'}`}>
+                  <span className={`text-xs font-semibold ${active ? 'text-ao-heading' : 'text-ao-text'}`}>
                     {q.symbol}
                   </span>
                   <span className="text-[9px] font-medium px-1 rounded bg-ao-bg text-ao-subtle border border-ao-border">

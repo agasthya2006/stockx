@@ -42,7 +42,7 @@ export function BenchmarkPage({ results = [], onRunBenchmark, onRefresh }) {
       {/* Header */}
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h1 className="text-lg font-bold text-white flex items-center gap-2">
+          <h1 className="text-lg font-bold text-ao-heading flex items-center gap-2">
             Algorithm Performance Benchmark
             <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-ao-buySoft text-ao-buy border border-ao-buy/30">
               REAL MEASUREMENTS
@@ -82,7 +82,7 @@ export function BenchmarkPage({ results = [], onRunBenchmark, onRefresh }) {
 
         <div className="ao-card p-4">
           <div className="text-[11px] text-ao-muted">1,000,000 Events (Optimized)</div>
-          <div className="num text-2xl font-bold text-white mt-1">
+          <div className="num text-2xl font-bold text-ao-heading mt-1">
             {oneMillion ? `${oneMillion.optimized.totalTimeMs.toFixed(1)} ms` : '—'}
           </div>
           <div className="num text-[11px] text-blue-300 mt-1">
@@ -113,7 +113,7 @@ export function BenchmarkPage({ results = [], onRunBenchmark, onRefresh }) {
       {/* Interactive Run Controls */}
       <div className="ao-card p-4 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="text-xs font-semibold text-white">Run Live Benchmark (5 iterations averaged)</div>
+          <div className="text-xs font-semibold text-ao-heading">Run Live Benchmark (5 iterations averaged)</div>
           <label className="flex items-center gap-2 text-[11px] text-ao-muted cursor-pointer">
             <input
               type="checkbox"
@@ -157,7 +157,7 @@ export function BenchmarkPage({ results = [], onRunBenchmark, onRefresh }) {
       {/* Detailed Comparison Table */}
       <div className="ao-card overflow-hidden">
         <div className="px-4 py-2.5 border-b border-ao-border flex items-center justify-between">
-          <h2 className="text-xs font-semibold text-white">Benchmark Results Table (Actual SQLite Records)</h2>
+          <h2 className="text-xs font-semibold text-ao-heading">Benchmark Results Table (Actual SQLite Records)</h2>
           <span className="text-[11px] text-ao-muted">All timings averaged across 5 runs</span>
         </div>
         <div className="overflow-x-auto">
@@ -182,7 +182,7 @@ export function BenchmarkPage({ results = [], onRunBenchmark, onRefresh }) {
             <tbody className="divide-y divide-ao-border/50">
               {results.map((r) => (
                 <tr key={r.eventCount} className="hover:bg-ao-hover/60">
-                  <td className="ao-td num font-bold text-white">
+                  <td className="ao-td num font-bold text-ao-heading">
                     {formatNumber(r.eventCount)}
                   </td>
                   <td className="ao-td num text-right text-ao-sell">
@@ -199,7 +199,7 @@ export function BenchmarkPage({ results = [], onRunBenchmark, onRefresh }) {
                   <td className="ao-td num text-right text-ao-muted">
                     {r.naive ? formatNumber(Math.round(r.naive.throughputOpsPerSec)) : '—'}
                   </td>
-                  <td className="ao-td num text-right text-white font-medium">
+                  <td className="ao-td num text-right text-ao-heading font-medium">
                     {formatNumber(Math.round(r.optimized.throughputOpsPerSec))}
                   </td>
                   <td className="ao-td num text-right text-ao-text">

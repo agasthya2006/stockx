@@ -26,7 +26,7 @@ function renderBold(text) {
   const parts = String(text || '').split(/(\*\*.*?\*\*)/g);
   return parts.map((part, idx) =>
     part.startsWith('**') && part.endsWith('**') ? (
-      <strong key={idx} className="text-white font-semibold">
+      <strong key={idx} className="text-ao-heading font-semibold">
         {part.slice(2, -2)}
       </strong>
     ) : (
@@ -132,7 +132,7 @@ export function AskAIPage({ traderId, onSelectSymbol, onPriceClick, onNavigate }
       {/* Header */}
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h1 className="text-lg font-bold text-white flex items-center gap-2">
+          <h1 className="text-lg font-bold text-ao-heading flex items-center gap-2">
             <Sparkles className="w-5 h-5 text-blue-400" />
             Ask AI — Market &amp; Timing Assistant
             <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-ao-primary/20 text-blue-300 border border-ao-primary/40">
@@ -175,10 +175,10 @@ export function AskAIPage({ traderId, onSelectSymbol, onPriceClick, onNavigate }
             <div className="flex items-start justify-between gap-2">
               <div>
                 <div className="flex items-center gap-1.5">
-                  <span className="text-xs font-bold text-white">{s.symbol}</span>
+                  <span className="text-xs font-bold text-ao-heading">{s.symbol}</span>
                   <span className="text-[10px] text-ao-subtle">{s.sector}</span>
                 </div>
-                <div className="num text-base font-bold text-white mt-0.5">{formatINR(s.ltp)}</div>
+                <div className="num text-base font-bold text-ao-heading mt-0.5">{formatINR(s.ltp)}</div>
               </div>
               <span
                 className={`inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full border ${biasStyle(
@@ -222,7 +222,7 @@ export function AskAIPage({ traderId, onSelectSymbol, onPriceClick, onNavigate }
         {/* Chat Panel */}
         <div className="xl:col-span-8 ao-card flex flex-col overflow-hidden">
           <div className="px-4 py-2.5 border-b border-ao-border flex items-center justify-between">
-            <span className="text-xs font-semibold text-white">Query StockX AI Assistant</span>
+            <span className="text-xs font-semibold text-ao-heading">Query StockX AI Assistant</span>
             <span className="text-[10px] text-ao-muted">Trader: {traderId}</span>
           </div>
 
@@ -234,7 +234,7 @@ export function AskAIPage({ traderId, onSelectSymbol, onPriceClick, onNavigate }
                 type="button"
                 disabled={asking}
                 onClick={() => handleAsk(prompt)}
-                className="text-[11px] px-2.5 py-1 rounded-full bg-ao-bg border border-ao-border text-ao-muted hover:text-white hover:border-ao-primary/60 transition-colors disabled:opacity-50"
+                className="text-[11px] px-2.5 py-1 rounded-full bg-ao-bg border border-ao-border text-ao-muted hover:text-ao-heading hover:border-ao-primary/60 transition-colors disabled:opacity-50"
               >
                 {prompt}
               </button>
@@ -264,7 +264,7 @@ export function AskAIPage({ traderId, onSelectSymbol, onPriceClick, onNavigate }
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="flex items-center gap-2">
-                      <span className="text-xs font-bold text-white flex items-center gap-1.5">
+                      <span className="text-xs font-bold text-ao-heading flex items-center gap-1.5">
                         <Sparkles className="w-3.5 h-3.5 text-blue-400" />
                         {msg.verdict}
                       </span>
@@ -295,7 +295,7 @@ export function AskAIPage({ traderId, onSelectSymbol, onPriceClick, onNavigate }
                           <div className="text-[9px] uppercase tracking-wider text-ao-subtle">
                             {m.label}
                           </div>
-                          <div className="num text-[11px] font-semibold text-white mt-0.5">
+                          <div className="num text-[11px] font-semibold text-ao-heading mt-0.5">
                             {m.value}
                           </div>
                         </div>
@@ -321,7 +321,7 @@ export function AskAIPage({ traderId, onSelectSymbol, onPriceClick, onNavigate }
                         onClick={() =>
                           handleOpenInTerminal(msg.symbol, msg.suggestedPrice, msg.suggestedSide)
                         }
-                        className="inline-flex items-center gap-1 text-[11px] font-semibold text-blue-300 hover:text-white transition-colors"
+                        className="inline-flex items-center gap-1 text-[11px] font-semibold text-blue-300 hover:text-ao-heading transition-colors"
                       >
                         Trade {msg.symbol} ({msg.suggestedSide || 'BUY'})
                         <ArrowRight className="w-3 h-3" />
@@ -376,13 +376,13 @@ export function AskAIPage({ traderId, onSelectSymbol, onPriceClick, onNavigate }
         <div className="xl:col-span-4 ao-card overflow-hidden">
           <div className="px-4 py-2.5 border-b border-ao-border flex items-center gap-2">
             <Clock className="w-4 h-4 text-ao-amber" />
-            <span className="text-xs font-semibold text-white">Best Time to Buy &amp; Sell (NSE)</span>
+            <span className="text-xs font-semibold text-ao-heading">Best Time to Buy &amp; Sell (NSE)</span>
           </div>
           <div className="divide-y divide-ao-border/60">
             {(insights?.marketSessionGuide || []).map((win) => (
               <div key={win.window} className="p-3.5">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="text-xs font-semibold text-white">{win.label}</span>
+                  <span className="text-xs font-semibold text-ao-heading">{win.label}</span>
                   <span className="num text-[10px] font-medium px-1.5 py-0.5 rounded bg-ao-bg border border-ao-border text-blue-300">
                     {win.window}
                   </span>
